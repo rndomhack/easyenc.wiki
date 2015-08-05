@@ -1,4 +1,4 @@
-# EasyEnc
+# Easyenc
 
 ## Plugin
 基本的にプラグインを読み込んで実行
