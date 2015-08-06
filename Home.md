@@ -91,6 +91,11 @@ core.on("postprocess", co.wrap(function *(options) {
         check: true
         ...
     },
+    addons: {
+        logo: {
+            path: "ABC.logo"
+        }
+    },
     global: {
         info: {
             video: [],
@@ -122,6 +127,11 @@ core.on("postprocess", co.wrap(function *(options) {
                 ...
             }
         }
-    ]
+    ],
+    "addons": {
+        "logo": {
+            "path": "ABC.logo"
+        }
+    },
 }
 ```
